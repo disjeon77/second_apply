@@ -1,0 +1,36 @@
+.container{
+    width: 100%;
+    max-width: 1090;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.container .row{
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+}
+
+.col-12{
+    grid-column: 1 / -1;
+}
+
+.col-4{
+    grid-column: span 4;
+}
+
+@media screen and (max-width: 797px) {
+    .col-md-6{
+        grid-column: span 6;
+    }
+}
+
+@media screen and (max-width: 698px) {
+    .col-sm-12{
+        grid-column: span 12;
+    }
+}
